@@ -60,7 +60,7 @@ csn-seismic-analyzer/
 Requiere **Python 3.9** o superior.
 
 ```bash
-git clone https://github.com/TU_USUARIO/csn-seismic-analyzer.git
+git clone https://github.com/marcelosanzana/csn-seismic-analyzer.git
 cd csn-seismic-analyzer
 pip install -r requirements.txt
 ```
