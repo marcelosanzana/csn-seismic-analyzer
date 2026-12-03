@@ -2,7 +2,7 @@
 """
 Procesamiento completo de registros sísmicos del EVTDB (CSN, Universidad de Chile)
 ==================================================================================
-""
+"""
 
 import io
 import os
