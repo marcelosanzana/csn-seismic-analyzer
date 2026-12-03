@@ -2,9 +2,7 @@
 """
 Procesamiento completo de registros sísmicos del EVTDB (CSN, Universidad de Chile)
 ==================================================================================
-Versión para Spyder: muestra los gráficos directamente en el panel Plots / Consola
-sin guardar imágenes automáticamente en disco.
-"""
+""
 
 import io
 import os
